@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio, Video and CSS Effects</title>
+    <link rel="stylesheet" href="audio.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Media and Animation Page</h1>
+        <p>Learning Audio, Video, Transform and Transition</p>
+    </header>
+
+    <main>
+
+        <!-- AUDIO SECTION -->
+        <section>
+            <h2>🎵 Audio Player</h2>
+
+            <p>Listen to the audio below.</p>
+
+            <audio controls loop>
+                <source src="https://music.apple.com/us/album/what-about-us/1269232054?i=1269232353" type="audio/mpeg">
+
+                Your browser does not support the audio element.
+            </audio>
+
+        </section>
+
+
+        <!-- VIDEO SECTION -->
+        <section>
+            <h2>🎬 Video Player</h2>
+
+            <p>Watch the video below.</p>
+
+            <video controls width="100%">
+                <source src="your-video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+
+        </section>
+
+
+        <!-- YOUTUBE SECTION -->
+        <section>
+            <h2>📺 YouTube Video</h2>
+
+            <iframe
+                width="100%"
+                height="315"
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="YouTube video player"
+                allowfullscreen>
+            </iframe>
+
+        </section>
+
+
+        <!-- TRANSFORM SECTION -->
+        <section>
+            <h2>🔄 CSS Transform</h2>
+
+            <p>Hover over the image to see it move and grow.</p>
+
+            <img src="figure.png" alt="Example figure"
+                 class="moving-image">
+
+        </section>
+
+
+        <!-- TRANSITION SECTION -->
+        <section>
+            <h2>⏱️ CSS Transition</h2>
+
+            <p>Move your mouse over the button.</p>
+
+            <button class="effect-button">
+                Hover Over Me!
+            </button>
+
+        </section>
+
+
+        <!-- ASSIGNMENT QUESTIONS -->
+        <section class="questions">
+
+            <h2>📝 Assignment Questions and Answers</h2>
+
+            <h3>1. What do you see when you add audio without controls?</h3>
+            <p>
+                When I add audio without controls, the audio player
+                is not visible on the webpage.
+            </p>
+
+            <h3>2. Can the browser play audio automatically?</h3>
+            <p>
+                Most browsers block automatic audio playback,
+                especially when the audio has sound.
+            </p>
+
+            <h3>3. What happens when you move or grow a box?</h3>
+            <p>
+                When an element moves or grows using transform,
+                the other elements usually stay in their original positions.
+            </p>
+
+            <h3>4. What must you add to autoplay a video?</h3>
+            <p>
+                I need to add the muted attribute along with
+                autoplay because browsers usually block videos
+                that play automatically with sound.
+            </p>
+
+            <h3>5. Does transition work when the mouse enters and leaves?</h3>
+            <p>
+                When transition is placed in the normal CSS rule,
+                the effect happens smoothly when the mouse enters
+                and when it leaves. When it is only in the hover
+                rule, the effect is not equally smooth in both directions.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>My Web Publishing Assignment</p>
+    </footer>
+
+</body>
+</html>
