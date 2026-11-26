@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bootstrap Website</title>
+
+  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+
+   
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">My Website</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#components">Components</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#questions">Questions</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="container mt-5" id="home">
+        <div class="p-5 mb-4 bg-light rounded-3">
+            <div class="container-fluid py-3">
+                <h1 class="display-5 fw-bold">Welcome to My Website!</h1>
+
+                <p class="col-md-8 fs-5">
+                    This website was created using Bootstrap.
+                    It includes different components and a responsive
+                    navigation bar.
+                </p>
+
+                <button class="btn btn-primary btn-lg" type="button">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mt-4" id="about">
+        <h2 class="text-center mb-4">About My Website</h2>
+
+        <p class="text-center">
+            Bootstrap is a framework that helps developers create
+            attractive and responsive websites easily. It provides
+            ready-made styles and components without writing a lot of CSS.
+        </p>
+    </div>
+
+    
+    <div class="container mt-5" id="components">
+        <h2 class="text-center mb-4">My Bootstrap Components</h2>
+
+        <div class="row">
+
+           
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Explore Technology</h5>
+
+                        <p class="card-text">
+                            Technology makes communication, learning,
+                            and everyday activities easier.
+                        </p>
+
+                        <a href="#questions" class="btn btn-primary">
+                            Read More
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 mb-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Learn Something New</h5>
+
+                        <p class="card-text">
+                            Learning web development helps us understand
+                            how websites are created and designed.
+                        </p>
+
+                        <a href="#questions" class="btn btn-success">
+                            Get Started
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+       
+        <div class="alert alert-info mt-3" role="alert">
+            Welcome! Thank you for visiting my Bootstrap website.
+        </div>
+
+    </div>
+
+    
+    <div class="container mt-5 mb-5" id="questions">
+        <h2 class="text-center mb-4">Assignment Questions & Answers</h2>
+
+        <div class="mb-4">
+            <h5>1. Can you use Bootstrap on your final project?</h5>
+
+            <p>
+                Yes, I can use Bootstrap on my final project.
+                It makes designing websites easier because it provides
+                ready-made styles and components. It also helps make
+                my website responsive on different screen sizes.
+            </p>
+        </div>
+
+        <hr>
+
+        <div class="mb-4">
+            <h5>2. Which components did you add to your page,
+                and which of them needed Bootstrap's JavaScript to work?</h5>
+
+            <p>
+                I added a navigation bar, cards, buttons, and an alert
+                to my page. The navigation bar needs Bootstrap's
+                JavaScript for its collapsible menu on smaller screens.
+                The cards, buttons, and alert do not need JavaScript
+                for their basic functions.
+            </p>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3">
+        <p class="mb-0">Melaia Maiwiriwiri | 2026</p>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
