@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discovering Fiji: Cultures, Traditions, and Lifestyle</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- Main Website Container -->
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>WELCOME TO MY WEBSITE</h1>
+            <h3>Discover the rich cultures, traditions, and lifestyle of Fiji.</h3>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <ul>
+                <li><a href="homepage.html">Homepage</a></li>
+                <li><a href="content1.html">Fijian Culture</a></li>
+                <li><a href="content2.html">Places in Fiji</a></li>
+                <li><a href="content3.html">Traditional Buildings</a></li>
+                <li><a href="content4.html">Fijian Info</a></li>
+            </ul>
+        </nav>
+
+        <!-- Introduction Section -->
+        <div class="intro">
+            <h2>Bula Vinaka Taciqu!</h2>
+
+            <p>
+                Welcome to my home page. My name is Mela, and I am from Fiji.
+                Fiji is a beautiful island country located in the South Pacific Ocean.
+                It is made up of more than 300 islands, with Viti Levu and Vanua Levu
+                being the two largest.
+
+                <br><br>
+
+                Its capital city is Suva, while Nadi is a popular destination for tourists.
+                Fiji is famous for its beautiful beaches, clear blue waters, tropical
+                forests, and friendly people.
+
+                The country has a rich culture influenced by Indigenous Fijian,
+                Indo-Fijian, and other Pacific communities. The main languages are
+                English, iTaukei, and Fiji Hindi.
+
+                Fiji is also known for its traditional food, music, dancing,
+                and welcoming culture.
+
+                <br><br>
+
+                I'll be presenting a lot about my home nation. Enjoy! &#128516;
+            </p>
+
+            <h2>Name: Melaia Maiwiriwiri</h2>
+        </div>
+
+        <!-- Photo Slideshow -->
+        <div class="photos">
+            <h2>Explore My Photos of Fiji</h2>
+
+            <div class="slideshow-container">
+
+                <div class="mySlides fade">
+                    <img src="IMG_7696.JPG" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7699.JPG" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7801.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7794.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7795.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7796.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7797.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7798.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7799.jpg" alt="Photo of Fiji">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="IMG_7800.jpg" alt="Photo of Fiji">
+                </div>
+
+            </div>
+
+            <div class="dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <!-- Why I Chose This Topic -->
+        <div class="reason">
+            <h2>Why I Chose This Topic</h2>
+
+            <p>
+                I chose this topic because I am passionate about preserving
+                and sharing the unique cultural heritage of Fiji. Through
+                this website, I aim to educate others about the diverse
+                traditions and lifestyles that define this beautiful
+                island nation of mine.
+            </p>
+        </div>
+
+        <!-- AI Disclosure -->
+        <div class="ai-disclosure">
+            <p>This AI-enhanced website was improved with the assistance of AI.</p>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Discovering Fiji | Created by Melaia Maiwiriwiri</p>
+        </footer>
+
+    </div>
+
+    <!-- AI-assisted JavaScript: Automatic photo slideshow -->
+    <script>
+        var slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            var i;
+            var slides = document.getElementsByClassName("mySlides");
+            var dots = document.getElementsByClassName("dot");
+
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+
+            slideIndex++;
+
+            if (slideIndex > slides.length) {
+                slideIndex = 1;
+            }
+
+            for (i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+
+            setTimeout(showSlides, 2500);
+        }
+    </script>
+
+</body>
+</html>

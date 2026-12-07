@@ -1,0 +1,189 @@
+
+/* General Website Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5eee3;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: white;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #7b3f00, #c58b45);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+header h3 {
+    font-weight: normal;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #3b2415;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 18px 20px;
+}
+
+nav li a:hover {
+    background-color: #c58b45;
+}
+
+/* Introduction Section */
+.intro {
+    padding: 30px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.intro h2 {
+    color: #895522;
+}
+
+/* Photo Section */
+.photos {
+    text-align: center;
+    padding: 30px 15px;
+    background-color: #f5eee3;
+}
+
+.photos h2 {
+    color: #895522;
+}
+
+/* Slideshow */
+.slideshow-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    max-height: 430px;
+    object-fit: contain;
+    border: 5px solid #895522;
+    border-radius: 10px;
+}
+
+/* Slideshow Dots */
+.dots {
+    text-align: center;
+    padding: 15px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 4px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.active {
+    background-color: #895522;
+}
+
+/* Slideshow Animation */
+.fade {
+    animation: fadeEffect 1.5s;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: 0.4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Why I Chose This Topic */
+.reason {
+    padding: 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.reason h2 {
+    color: #895522;
+}
+
+/* AI Disclosure */
+.ai-disclosure {
+    background-color: #eee1cf;
+    color: #555;
+    text-align: center;
+    padding: 12px;
+    font-size: 13px;
+}
+
+/* Footer */
+footer {
+    background-color: #3b2415;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Mobile-Friendly Design */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav li a {
+        padding: 12px;
+    }
+
+    .intro,
+    .reason {
+        padding: 20px;
+    }
+
+    .slideshow-container {
+        width: 95%;
+    }
+
+    .mySlides img {
+        max-height: 300px;
+    }
+}

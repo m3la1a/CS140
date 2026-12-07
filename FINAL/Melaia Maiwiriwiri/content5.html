@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about everyday life in Fiji and share your thoughts.">
+    <title>Fijian Lifestyle | Discovering Fiji</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<body>
+
+<header>
+    <h1>FIJIAN LIFESTYLE</h1>
+    <h3>Everyday Life in Fiji</h3>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="homepage.html">Homepage</a></li>
+        <li><a href="content1.html">Fijian Culture</a></li>
+        <li><a href="content2.html">Places in Fiji</a></li>
+        <li><a href="content3.html">Traditional Buildings</a></li>
+        <li><a href="content4.html">Fijian Information</a></li>
+        <li><a class="current" href="content5.html">Fijian Lifestyle</a></li>
+    </ul>
+</nav>
+
+<main class="content">
+    <h2>Life in Fiji</h2>
+
+    <img src="IMG_7794.jpg" alt="A village in Fiji">
+
+    <p>
+        Fijian lifestyle is strongly connected to family, community,
+        and cultural traditions. Many people enjoy spending time
+        together, sharing meals, attending celebrations, and helping
+        their neighbors.
+    </p>
+
+    <h2>Share Your Thoughts About Fiji</h2>
+
+    <form id="fijiForm">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="favorite">Favorite Part of Fiji:</label>
+        <select id="favorite" required>
+            <option value="">Choose one</option>
+            <option value="Culture">Culture</option>
+            <option value="Beaches">Beaches</option>
+            <option value="Food">Food</option>
+            <option value="Traditions">Traditions</option>
+        </select>
+
+        <label for="visit">Have you visited Fiji?</label>
+        <select id="visit" required>
+            <option value="">Choose one</option>
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+
+        <label for="message">Your Message:</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="formMessage" aria-live="polite"></p>
+
+    <section class="ai-disclosure">
+        <p>AI Disclosure: AI tools assisted with improving this page, AI did not write my code.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Discovering Fiji</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
